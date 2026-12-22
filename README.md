@@ -1,4 +1,4 @@
-# Predicting early hospital readmission in diabetic patients 
+# Predicting early hospital readmission in diabetic patients
 
 🇬🇧 English · [🇪🇸 Español](README.es.md)
 
@@ -47,6 +47,18 @@ Evaluated on the hold-out validation set (13,998 patients, 1,257 positives):
 
 The full discussion, tables and limitations are in the [report](docs/report_en.docx) (also in [Catalan](docs/report_ca.docx)) and the [presentation](docs/presentation_ca.pptx) (Catalan).
 
+## Figures
+
+![Global model comparison](docs/figures/00_global_model_comparison.png)
+
+| Random Forest: top 15 variables | Ensembles: F1 vs. number of estimators |
+|---|---|
+| ![Random Forest variable importance](docs/figures/15_random_forest_top15_importance.png) | ![Ensembles F1 vs n_estimators](docs/figures/16_ensembles_f1_vs_n_estimators.png) |
+
+![Optimal Decision Tree (depth 4, 11 leaves)](docs/figures/10_decision_tree_optimal.png)
+
+All the figures of the analysis are in [`docs/figures/`](docs/figures/). They come from the executed notebook, so their labels are in Catalan (except the global comparison, which is built from the final table of the notebook).
+
 ## Repository structure
 
 ```
@@ -60,7 +72,8 @@ The full discussion, tables and limitations are in the [report](docs/report_en.d
 ├── docs/
 │   ├── report_en.docx                             # project report (English)
 │   ├── report_ca.docx                             # project report (Catalan, original)
-│   └── presentation_ca.pptx                       # slides (Catalan)
+│   ├── presentation_ca.pptx                       # slides (Catalan)
+│   └── figures/                                   # all figures of the analysis
 ├── results/                                       # generated files (clean CSV, figures)
 ├── requirements.txt
 ├── LICENSE

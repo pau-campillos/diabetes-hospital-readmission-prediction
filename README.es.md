@@ -47,6 +47,18 @@ Evaluados sobre el conjunto de validación (13.998 pacientes, 1.257 positivos):
 
 La discusión completa, las tablas y las limitaciones están en la [memoria](docs/report_ca.docx) (también en [inglés](docs/report_en.docx)) y en la [presentación](docs/presentation_ca.pptx) (en catalán).
 
+## Figuras
+
+![Comparación global de modelos](docs/figures/00_global_model_comparison.png)
+
+| Random Forest: 15 variables principales | Ensembles: F1 según nº de estimadores |
+|---|---|
+| ![Importancia de variables Random Forest](docs/figures/15_random_forest_top15_importance.png) | ![Ensembles F1 según n_estimators](docs/figures/16_ensembles_f1_vs_n_estimators.png) |
+
+![Árbol de decisión óptimo (profundidad 4, 11 hojas)](docs/figures/10_decision_tree_optimal.png)
+
+Todas las figuras del análisis están en [`docs/figures/`](docs/figures/). Salen del notebook ejecutado, así que sus etiquetas están en catalán (salvo la comparación global, creada a partir de la tabla final del notebook).
+
 ## Estructura del repositorio
 
 ```
@@ -60,7 +72,8 @@ La discusión completa, las tablas y las limitaciones están en la [memoria](doc
 ├── docs/
 │   ├── report_en.docx                             # memoria (inglés)
 │   ├── report_ca.docx                             # memoria (catalán, original)
-│   └── presentation_ca.pptx                       # presentación (catalán)
+│   ├── presentation_ca.pptx                       # presentación (catalán)
+│   └── figures/                                   # todas las figuras del análisis
 ├── results/                                       # archivos generados (CSV limpio, figuras)
 ├── requirements.txt
 ├── LICENSE
